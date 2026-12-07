@@ -1,1 +1,9 @@
 jurdzinski_grzegorz_projekt.*
+
+# Build outputs (make build)
+_build/
+*.cm[iox]
+*.o
+
+# Repo-local opam switch (make setup)
+_opam/
